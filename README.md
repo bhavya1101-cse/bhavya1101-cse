@@ -11,8 +11,8 @@
 ---
 
 ### 🚀 About me
-- 🛡️ I build **AI-powered security tools**: email forensics, log analysis, and digital identity checks
 - 💻 Full-stack web developer: React, Node.js, Express, MongoDB, FastAPI
+- 🛡️ I build **AI-powered security tools**: email forensics, log analysis, and digital identity checks
 - 🏆 Hackathons: **Smart India Hackathon 2026** (team lead, cleared the internal round), Demux (BVRIT), NeuraX 3.0 (CMR), TKR 3-day hackathon
 - 🧑‍💼 Completed 2 full-stack web development internships (Future Interns, InAmigos Foundation)
 - 📚 Currently learning: DSA in Java and C++, and AI/ML (IIIT Hyderabad iHub program)
