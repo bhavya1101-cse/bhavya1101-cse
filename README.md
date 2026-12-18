@@ -11,7 +11,8 @@
 ---
 
 ### 🚀 About me
-- 💻 Full-stack web developer: React, Node.js, Express, MongoDB, FastAPI
+- 💻 Full-stack web developer: Node.js, Express, MongoDB, EJS, React, FastAPI
+- 🏠 Latest build: **[StayScape](https://stay-scape-sk11.onrender.com/listings)**, a live accommodation booking platform
 - 🛡️ I build **AI-powered security tools**: email forensics, log analysis, and digital identity checks
 - 🏆 Hackathons: **Smart India Hackathon 2026** (team lead, cleared the internal round), Demux (BVRIT), NeuraX 3.0 (CMR), TKR 3-day hackathon
 - 🧑‍💼 Completed 2 full-stack web development internships (Future Interns, InAmigos Foundation)
@@ -28,6 +29,8 @@
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+![EJS](https://img.shields.io/badge/EJS-B4CA65?style=flat&logo=ejs&logoColor=black)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
@@ -36,7 +39,26 @@
 
 ---
 
-### 📌 Featured projects
+### ⭐ Spotlight: StayScape
+
+**[StayScape](https://github.com/bhavya1101-cse/stay-scape)** is a full-stack accommodation booking platform, inspired by Airbnb, where people list stays, browse them by category or country, see each one on a map and leave reviews.
+
+- 🔐 Sign-up and login with Passport.js; only owners can edit or delete their listings, and only authors can delete their reviews
+- 🖼️ Image uploads to Cloudinary and location maps with Mapbox geocoding
+- ⭐ Star-rated reviews, category filters and country search
+- 🧱 MVC structure with Express routers, controllers and Mongoose models, plus Joi validation and custom error handling
+- ☁️ Deployed on Render with MongoDB Atlas
+
+**Stack:** Node.js · Express · MongoDB · EJS · Bootstrap · Passport · Cloudinary · Mapbox
+
+<p>
+  <a href="https://stay-scape-sk11.onrender.com/listings"><img src="https://img.shields.io/badge/Live_Demo-222222?style=flat&logo=render&logoColor=white" alt="Live demo"></a>
+  <a href="https://github.com/bhavya1101-cse/stay-scape"><img src="https://img.shields.io/badge/Source_Code-181717?style=flat&logo=github&logoColor=white" alt="Source code"></a>
+</p>
+
+---
+
+### 📌 More projects
 
 | Project | What it does | Stack |
 |---|---|---|
