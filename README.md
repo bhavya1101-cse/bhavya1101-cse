@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/bhavya-sri-8a514337b"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="/https://bhavya1101-cse.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-222222?style=flat&logo=githubpages&logoColor=white" alt="Portfolio"></a>
+  <a href="https://bhavya1101-cse.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-222222?style=flat&logo=githubpages&logoColor=white" alt="Portfolio"></a>
 </p>
 
 ---
